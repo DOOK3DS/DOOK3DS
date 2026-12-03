@@ -3,7 +3,7 @@
 # Check out my skills!
 - Languages
 
-[![Languages](https://skillicons.dev/icons?i=python,html,css,js,bash)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=python,html,css,js,bash,rust,powershell)](https://skillicons.dev)
 - Tools
 
 [![Tools](https://skillicons.dev/icons?i=blender,git,vscode,discord,github)](https://skillicons.dev)
@@ -23,6 +23,6 @@
 
 <p align="center"><img src="https://count.getloli.com/get/@:DOOK3DS" alt=":DOOK3DS" /></p>
 
-## 🌟 Stargazers over time
+## ?? Stargazers over time
 
 [![Stargazers over time](https://chart.yhype.me/github/repository-star/v1/1210960065.svg)](https://yhype.me?utm_source=github&utm_medium=dook3ds-dook&utm_content=chart-repository-star-cumulative)
